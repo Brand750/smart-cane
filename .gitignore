@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+smart_cane_env/
+logs/
+audio_cache/
+runs/
+data/train/
+data/valid/
+data/test/
+yolo*.pt
+.vscode/
+.idea/

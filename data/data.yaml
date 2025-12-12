@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['door']
+
+roboflow:
+  workspace: smartcane-fpb8l
+  project: door-detection-26wc3-vlwca
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/smartcane-fpb8l/door-detection-26wc3-vlwca/dataset/1
